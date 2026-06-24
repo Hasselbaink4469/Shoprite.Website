@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoprite Wholesale Project Clone</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <style>
+        /* Global & Custom Theme Color Overrides */
+        :root {
+            --sr-red: #191b8b;
+            --sr-gold: #000000;
+            --sr-dark-red: #111e96;
+        }
+
+        /* 1. Top Utility Header Styling */
+        .bg-gold-header {
+            background-color: var(--sr-gold) !important;
+        }
+        .top-nav-tab {
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            padding: 10px 22px;
+            display: inline-block;
+            font-weight: 500;
+            transition: all 0.8s ease;
+        }
+        .top-nav-tab:hover {
+            color: #fff;
+            background-color: rgba(255, 255, 255, 0.15);
+        }
+        .top-nav-tab.active-tab {
+            background-color: white;
+            color: var(--sr-red) !important;
+            border-top-left-radius: 4px;
+            border-top-right-radius: 8px;
+            font-weight: 600;
+        }
+
+        /* 2. Main Navigation Styling */
+        .navbar-brand-sr {
+            font-weight: 900;
+            font-size: 2rem;
+            color: var(--sr-red);
+            letter-spacing: -0.5px;
+        }
+        .dropdown-menu {
+            border: 1px solid #eee;
+            box-shadow: 0 4px 4px rgba(15, 30, 163, 0.05);
+        }
+
+        /* Content headings style */
+        .section-header-green {
+            color: #113826;
+            font-weight: 700;
+            border-bottom: 2px solid #244b39;
+            padding-bottom: 6px;
+        }
+        
+        /* Footer Styling */
+        .mega-footer-sr {
+            background-color: #000000; 
+            color: white;
+            padding-top: 4rem;
+            padding-bottom: 3rem;
+        }
+        .mega-footer-sr h5 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+        .mega-footer-sr ul li {
+            margin-bottom: 0.6rem;
+        }
+        .mega-footer-sr ul li a {
+            color: rgba(255, 255, 255, 0.85);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+        .mega-footer-sr ul li a:hover {
+            color: var(--sr-gold);
+        }
+        .brand-summary-text {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.9);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP HEADER -->
+    <div class="bg-gold-header pt-2 px-3">
+        <div class="container-fluid d-flex justify-content-center align-items-end gap-5">
+            <div class="d-flex">
+                <a href="assignment with Hanipher.html" class="top-nav-tab">Personal</a>
+                <a href="wholesale.html" class="top-nav-tab active-tab">Wholesale</a>
+                <a href="liquorshop.html" class="top-nav-tab">LiquorShop</a>
+                <a href="our stores.html" class="top-nav-tab">Our Stores</a>
+                <a href="about.html" class="top-nav-tab">About</a>
+                <a href="#" class="top-nav-tab">News</a>
+            </div>
+            <div class="text-white pb-2 d-none d-md-flex gap-3 fs-5">
+                <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- LOGO & MAIN NAV -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3">
+        <div class="container-fluid d-flex justify-content-center align-items-center gap-5">
+            <a class="navbar brand navbar-brand-sr text-shoprite-red" href="assignment with Hanipher.html">
+                <img src="images/logo.jpeg" alt="supermarket logo" style="height: 60px; width: auto;">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#srNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-center" id="srNavbar">
+                <ul class="navbar-nav flex-row gap-4">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-medium text-dark" href="#" data-bs-toggle="dropdown">Products</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item py-2" href="#">Fresh Groceries</a></li>
+                            <li><a class="dropdown-item py-2" href="#">Bakery & Confectionery</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-medium text-dark" href="#" data-bs-toggle="dropdown">Support</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item py-2" href="#">Smart Shopper Help</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-medium text-dark" href="#" data-bs-toggle="dropdown">Downloads</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item py-2" href="#">Weekly Catalog PDF</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link fw-medium text-dark" href="#">My Portal</a></li>
+                </ul>
+            </div>
+            
+            <div class="d-flex align-items-center gap-3">
+                <i class="bi bi-search fs-5 text-secondary" style="cursor: pointer;"></i>
+                <div class="position-relative">
+                    <i class="bi bi-cart3 fs-5 text-shoprite-red" style="cursor: pointer;"></i>
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark" style="font-size: 0.65rem;">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- NEW WHOLESALE MAIN CONTENT -->
+ <!-- NEW WHOLESALE MAIN CONTENT -->
+    <div class="container my-5">
+        <h2 class="section-header-green mb-4 fs-3">Wholesale Bulk Departments</h2>
+        
+        <div class="row g-4">
+            
+            <!-- Section 1: Bulk Groceries (Using chachitatu.jpg as a full picture background) -->
+            <div class="col-12 mb-3">
+                <div class="position-relative overflow-hidden rounded-3 d-flex align-items-center" style="min-height: 380px;">
+                    <!-- Full Background Picture -->
+                    <img src="images/wholesale1.jpg" alt="Bulk Groceries" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+                    <!-- Dark Gradient Overlay to make the words jump out -->
+                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(90deg, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.4) 100%);"></div>
+                    
+                    <!-- Words on Top -->
+                    <div class="position-relative z-1 p-5 text-white col-md-8 col-lg-6">
+                        <div class="d-flex align-items-center gap-2 mb-2">
+                            <i class="bi bi-box-seam fs-4 text-warning"></i>
+                            <span class="badge bg-warning text-dark fw-bold text-uppercase">Bulk Stock</span>
+                        </div>
+                        <h3 class="display-5 fw-bold mb-3">Bulk Groceries</h3>
+                        <p class="lead opacity-90">Order food items, kitchen essentials, and household commodities in wholesale crates or complete pallets.</p>
+                        <a href="#" class="btn btn-warning fw-bold rounded-pill text-uppercase px-4 py-2 mt-2 shadow-sm">View Pricing</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: SME Commercial Supply (Using black friday.jpg as a full picture background) -->
+            <div class="col-12">
+                <div class="position-relative overflow-hidden rounded-3 d-flex align-items-center" style="min-height: 380px;">
+                    <!-- Full Background Picture -->
+                    <img src="images/wholesale2.jpg" alt="SME Supply Logistics" class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+                    <!-- Dark Gradient Overlay -->
+                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(90deg, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.4) 100%);"></div>
+                    
+                    <!-- Words on Top -->
+                    <div class="position-relative z-1 p-5 text-white col-md-8 col-lg-6">
+                        <div class="d-flex align-items-center gap-2 mb-2">
+                            <i class="bi bi-truck fs-4 text-warning"></i>
+                            <span class="badge bg-success fw-bold text-uppercase">Logistics Solutions</span>
+                        </div>
+                        <h3 class="display-5 fw-bold mb-3">SME Commercial Supply</h3>
+                        <p class="lead opacity-90">Tailored stock delivery pipelines designed directly to supply your local storefront, warehouse, or distribution depot.</p>
+                        <a href="#" class="btn btn-warning fw-bold rounded-pill text-uppercase px-4 py-2 mt-2 shadow-sm">Setup Portal</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- FOOTER -->
+    <footer class="mega-footer-sr">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-6 col-md-2">
+                    <h5>Personal</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="assignment with Hanipher.html">Products</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Downloads</a></li>
+                        <li><a href="#">My Portal</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5>Enterprise</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Office Delivery</a></li>
+                        <li><a href="#">SME Supply Plans</a></li>
+                        <li><a href="#">Bulk Hosting</a></li>
+                        <li><a href="#">Contracts</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5>About</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Core Values</a></li>
+                        <li><a href="#">Company Profile</a></li>
+                        <li><a href="#">Directors</a></li>
+                        <li><a href="#">Management</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5>Media</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="#">Press Releases</a></li>
+                        <li><a href="#">Promotions</a></li>
+                        <li><a href="#">Procurements</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <div class="d-flex flex-column align-items-start align-items-md-end text-md-end">
+                        <h3 class="fw-black mb-2 tracking-wide text-white" style="font-weight:900;">SHOPRITE</h3>
+                        <p class="brand-summary-text small mb-4">
+                            Shoprite is a prominent and trusted retail brand. This operational excellence is established through being a market-leader with customer-first delivery strategies and innovative value systems.
+                        </p>
+                        <div class="small opacity-75">
+                            &copy; 2026 Shoprite Retail Networks Ltd.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
